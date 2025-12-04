@@ -1,0 +1,5 @@
+{
+  "name": "EnvSwitcher Web CLI",
+  "description": "A web-based simulation of the EnvSwitcher CLI utility. Manage environment variables, edit configuration files, and execute switch commands in a simulated terminal environment.",
+  "requestFramePermissions": []
+}
